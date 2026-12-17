@@ -17,6 +17,7 @@ ECE Graduate & Aspiring Embedded Systems Engineer specializing in C/C++, Data St
 
 - **[Data-Structures-in-C](https://github.com/ashik-p-s/Data-Structures-in-C)** — Custom implementations of Hash Tables (Inverted Search) and Doubly Linked Lists (APC Calculator).
 - **[c-programming](https://github.com/ashik-p-s/c-programming)** — Low-level C utilities including LSB Steganography, MP3 Tag Editor, and Source2HTML.
+- **[Linux-Internals](https://github.com/ashik-p-s/Linux-Internals)** — Linux systems programming in C, featuring a custom shell (`minishell`) with pipes, signal handling, and job control.
 
 ---
 
